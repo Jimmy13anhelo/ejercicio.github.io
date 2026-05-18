@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Impuestos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>Cálculo de Impuesto Laboral</h2>
+        
+        <div class="campo">
+            <label for="nombre">Nombre del Empleado:</label>
+            <input type="text" id="nombre" placeholder="Ingrese el nombre">
+        </div>
+        
+        <div class="campo">
+            <label for="sueldo">Sueldo Mensual (S/):</label>
+            <input type="number" id="sueldo" placeholder="Ingrese el sueldo">
+        </div>
+        
+        <button onclick="calcularYMostrar()">Calcular Resultados</button>
+
+        <table id="tablaResultados">
+            <thead>
+                <tr>
+                    <th colspan="2" style="text-align: center;">Resultados del Trabajador</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Empleado:</strong></td>
+                    <td id="outNombre"></td>
+                </tr>
+                <tr>
+                    <td><strong>Sueldo Bruto:</strong></td>
+                    <td id="outSueldo"></td>
+                </tr>
+                <tr>
+                    <td><strong>Impuesto (%):</strong></td>
+                    <td id="outPorcentaje"></td>
+                </tr>
+                <tr>
+                    <td><strong>Descuento por Impuesto:</strong></td>
+                    <td id="outMontoImpuesto"></td>
+                </tr>
+                <tr>
+                    <td><strong>Sueldo Neto a Recibir:</strong></td>
+                    <td id="outSueldoNeto"></td>
+                </tr>
+                <tr>
+                    <td><strong>Estado Tributario:</strong></td>
+                    <td id="outEstado"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
